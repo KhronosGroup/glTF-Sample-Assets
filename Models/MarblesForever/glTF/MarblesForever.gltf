@@ -1,23 +1,23 @@
 {
 	"asset":{
-		"copyright":"CC BY 4.0, The Khronos Group, created by Eric Chadwick, 2026",
+		"copyright":"CCBY 4.0, The Khronos Group, created by Eric Chadwick",
 		"generator":"Khronos glTF Blender I/O v5.0.21",
 		"version":"2.0"
 	},
 	"extensionsUsed":[
-		"KHR_animation_pointer",
-		"KHR_implicit_shapes",
 		"KHR_lights_punctual",
-		"KHR_materials_clearcoat",
-		"KHR_materials_emissive_strength",
-		"KHR_materials_transmission",
-		"KHR_materials_volume",
+		"KHR_implicit_shapes",
 		"KHR_physics_rigid_bodies",
-		"KHR_texture_transform"
+		"KHR_materials_clearcoat",
+		"KHR_materials_transmission",
+		"KHR_materials_emissive_strength",
+		"KHR_texture_transform",
+		"KHR_materials_volume",
+		"KHR_animation_pointer"
 	],
 	"extensionsRequired":[
-		"KHR_implicit_shapes",
-		"KHR_physics_rigid_bodies"
+		"KHR_lights_punctual",
+		"KHR_texture_transform"
 	],
 	"extensions":{
 		"KHR_lights_punctual":{
@@ -235,7 +235,8 @@
 				52,
 				53,
 				54,
-				55
+				55,
+				56
 			]
 		}
 	],
@@ -1420,6 +1421,21 @@
 				0.8490266799926758,
 				-0.18735302984714508
 			]
+		},
+		{
+			"camera":6,
+			"name":"Camera Shaft",
+			"rotation":[
+				-0.6172481775283813,
+				-0.0130305802449584,
+				-0.010225255973637104,
+				0.7865941524505615
+			],
+			"translation":[
+				-0.1014995127916336,
+				0.8125836253166199,
+				-0.10581349581480026
+			]
 		}
 	],
 	"cameras":[
@@ -1476,6 +1492,15 @@
 				"znear":0.009999999776482582
 			},
 			"type":"perspective"
+		},
+		{
+			"name":"Camera Shaft",
+			"perspective":{
+				"yfov":0.7853981852531433,
+				"zfar":3,
+				"znear":0.0010000000474974513
+			},
+			"type":"perspective"
 		}
 	],
 	"animations":[
@@ -1493,7 +1518,7 @@
 					}
 				}
 			],
-			"name":"light-blinkerAction",
+			"name":"light-blinker",
 			"samplers":[
 				{
 					"input":129,
@@ -1516,7 +1541,7 @@
 					}
 				}
 			],
-			"name":"elevator",
+			"name":"elevator-scroll",
 			"samplers":[
 				{
 					"input":129,
@@ -1539,7 +1564,7 @@
 					}
 				}
 			],
-			"name":"elevator.002Action",
+			"name":"elevator-scroll2",
 			"samplers":[
 				{
 					"input":129,
