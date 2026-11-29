@@ -38,11 +38,6 @@ The glass track and metallic grid cover were modeled using Loft Compound objects
 
 A metallic grid was added above the glass track to reduce the possibility of fast-moving balls bouncing themselves out of the track. However some balls still managed to exit the ramp.
 
-To catch errant balls, a large invisible floor was added below the entire structure. This was modeled to funnel any fallen balls back towards an opening in the center shaft, where they would be picked up to be delivered back to the top.
-
-![A screenshot of the floor funnel mesh](screenshot/floor-funnel.jpg)
-<br/>_The floor funnel (shown here in red) was shaped to catch errant balls._
-
 ## Physics Setup
 
 Physics shapes and behavior were set up in Blender using the [Blender glTF Physics toolset](https://github.com/eoineoineoin/glTF_Physics_Blender_Exporter).
@@ -51,7 +46,20 @@ Although there is some [documentation for the exporter](https://github.com/eoine
 
 It was extremely helpful to have access to the [WaterWheel sample asset](https://github.com/eoineoineoin/glTF_Physics/tree/master/samples/WaterWheel) as this has many similar physics behaviors.
 
+To catch errant balls, a large invisible floor was added below the entire structure. This was modeled to funnel any fallen balls back towards an opening in the center shaft, where they would be picked up to be delivered back to the top.
+
+![A screenshot of the floor funnel mesh](screenshot/floor-funnel.jpg)
+<br/>_The floor funnel was modeled as a spiral to catch errant balls and direct them towards the bottom opening._
+
 To recover the balls at the bottom, an invisible elevator shaft mesh was created with holes at the bottom and top. An Archimedes Screw mesh was added inside to pull the balls up this central shaft and deposit them at the top of the track. The screw is driven by the KHR_physics_rigid_bodies extension using an Angular Velocity to rotate it around the up axis.
+
+![Screenshot of physics shapes with screw selected](screenshot/archimedes-screw.jpg)
+<br/>_The Archimedes screw physics shape._
+
+The renderable track could have been used for collisions, but it is better for performance to use simplified physics meshes.
+
+![Screenshot of physics shapes with track selected](screenshot/track-physics.jpg)
+<br/>_The physics shapes for the track._
 
 Editing the physics parameters involved a lot of fine-tuning. Some physics parameters can be previewed in Blender just by pressing the Play Animation button. However, many functions like Angular Velocity and Damping can't be shown in Blender, so this required frequent exporting to glTF, and loading the result into web viewers which were modified to support these new physics extensions.
 

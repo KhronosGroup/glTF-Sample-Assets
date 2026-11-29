@@ -1,6 +1,6 @@
 {
 	"asset":{
-		"copyright":"CCBY 4.0, The Khronos Group, created by Eric Chadwick",
+		"copyright":"CCBY 4.0, The Khronos Group, created by Eric Chadwick, 2026",
 		"generator":"Khronos glTF Blender I/O v5.0.21",
 		"version":"2.0"
 	},
@@ -28,7 +28,7 @@
 						1,
 						0
 					],
-					"intensity":0.07957747154594767,
+					"intensity":0.039788735772973836,
 					"type":"point",
 					"name":"pointlight2"
 				},
@@ -38,7 +38,7 @@
 						0,
 						1
 					],
-					"intensity":0.07957747154594767,
+					"intensity":0.039788735772973836,
 					"type":"point",
 					"name":"pointlight3"
 				},
@@ -48,7 +48,7 @@
 						0,
 						0
 					],
-					"intensity":0.07957747154594767,
+					"intensity":0.039788735772973836,
 					"type":"point",
 					"name":"pointlight1"
 				}
@@ -60,12 +60,6 @@
 					"type":"sphere",
 					"sphere":{
 						"radius":0.0200000012935197
-					}
-				},
-				{
-					"type":"sphere",
-					"sphere":{
-						"radius":0.05935712988231604
 					}
 				}
 			]
@@ -236,7 +230,11 @@
 				53,
 				54,
 				55,
-				56
+				56,
+				57,
+				58,
+				59,
+				60
 			]
 		}
 	],
@@ -362,18 +360,6 @@
 			]
 		},
 		{
-			"extensions":{
-				"KHR_physics_rigid_bodies":{
-					"collider":{
-						"geometry":{
-							"convexHull":false,
-							"mesh":3
-						},
-						"physicsMaterial":1,
-						"collisionFilter":1
-					}
-				}
-			},
 			"mesh":3,
 			"name":"elevator-foil",
 			"rotation":[
@@ -389,18 +375,6 @@
 			]
 		},
 		{
-			"extensions":{
-				"KHR_physics_rigid_bodies":{
-					"collider":{
-						"geometry":{
-							"convexHull":false,
-							"mesh":4
-						},
-						"physicsMaterial":1,
-						"collisionFilter":1
-					}
-				}
-			},
 			"mesh":4,
 			"name":"elevator-padding",
 			"rotation":[
@@ -416,18 +390,6 @@
 			]
 		},
 		{
-			"extensions":{
-				"KHR_physics_rigid_bodies":{
-					"collider":{
-						"geometry":{
-							"convexHull":false,
-							"mesh":5
-						},
-						"physicsMaterial":1,
-						"collisionFilter":1
-					}
-				}
-			},
 			"mesh":5,
 			"name":"elevator-struts",
 			"rotation":[
@@ -470,17 +432,6 @@
 			]
 		},
 		{
-			"extensions":{
-				"KHR_physics_rigid_bodies":{
-					"collider":{
-						"geometry":{
-							"shape":1
-						},
-						"physicsMaterial":1,
-						"collisionFilter":1
-					}
-				}
-			},
 			"mesh":7,
 			"name":"orbiter-moon",
 			"translation":[
@@ -547,18 +498,6 @@
 			]
 		},
 		{
-			"extensions":{
-				"KHR_physics_rigid_bodies":{
-					"collider":{
-						"geometry":{
-							"convexHull":false,
-							"mesh":10
-						},
-						"physicsMaterial":1,
-						"collisionFilter":1
-					}
-				}
-			},
 			"mesh":10,
 			"name":"track-glass-above",
 			"translation":[
@@ -568,18 +507,6 @@
 			]
 		},
 		{
-			"extensions":{
-				"KHR_physics_rigid_bodies":{
-					"collider":{
-						"geometry":{
-							"convexHull":false,
-							"mesh":11
-						},
-						"physicsMaterial":1,
-						"collisionFilter":1
-					}
-				}
-			},
 			"mesh":11,
 			"name":"track-glass-below",
 			"translation":[
@@ -589,18 +516,6 @@
 			]
 		},
 		{
-			"extensions":{
-				"KHR_physics_rigid_bodies":{
-					"collider":{
-						"geometry":{
-							"convexHull":false,
-							"mesh":12
-						},
-						"physicsMaterial":1,
-						"collisionFilter":1
-					}
-				}
-			},
 			"mesh":12,
 			"name":"track-struts-above",
 			"translation":[
@@ -610,18 +525,6 @@
 			]
 		},
 		{
-			"extensions":{
-				"KHR_physics_rigid_bodies":{
-					"collider":{
-						"geometry":{
-							"convexHull":false,
-							"mesh":13
-						},
-						"physicsMaterial":1,
-						"collisionFilter":1
-					}
-				}
-			},
 			"mesh":13,
 			"name":"track-struts-below",
 			"translation":[
@@ -746,18 +649,6 @@
 			]
 		},
 		{
-			"extensions":{
-				"KHR_physics_rigid_bodies":{
-					"collider":{
-						"geometry":{
-							"convexHull":false,
-							"mesh":15
-						},
-						"physicsMaterial":1,
-						"collisionFilter":1
-					}
-				}
-			},
 			"mesh":15,
 			"name":"orbiter-foil",
 			"rotation":[
@@ -1143,7 +1034,7 @@
 				"KHR_physics_rigid_bodies":{
 					"collider":{
 						"geometry":{
-							"convexHull":true,
+							"convexHull":false,
 							"mesh":30
 						},
 						"physicsMaterial":1,
@@ -1169,7 +1060,7 @@
 				"KHR_physics_rigid_bodies":{
 					"collider":{
 						"geometry":{
-							"convexHull":true,
+							"convexHull":false,
 							"mesh":31
 						},
 						"physicsMaterial":1,
@@ -1195,7 +1086,7 @@
 				"KHR_physics_rigid_bodies":{
 					"collider":{
 						"geometry":{
-							"convexHull":true,
+							"convexHull":false,
 							"mesh":32
 						},
 						"physicsMaterial":1,
@@ -1284,7 +1175,7 @@
 		},
 		{
 			"camera":0,
-			"name":"Camera Overview",
+			"name":"Camera",
 			"rotation":[
 				-0.24321037530899048,
 				-0.33036619424819946,
@@ -1299,7 +1190,7 @@
 		},
 		{
 			"camera":1,
-			"name":"Camera Below",
+			"name":"Camera",
 			"rotation":[
 				0.36573871970176697,
 				-0.1492994874715805,
@@ -1314,7 +1205,7 @@
 		},
 		{
 			"camera":2,
-			"name":"Camera Orbiter",
+			"name":"Camera",
 			"rotation":[
 				-0.43242427706718445,
 				0.18836276233196259,
@@ -1329,7 +1220,7 @@
 		},
 		{
 			"camera":3,
-			"name":"Camera Wheel",
+			"name":"Camera",
 			"rotation":[
 				-0.2170639932155609,
 				0.5260805487632751,
@@ -1394,7 +1285,7 @@
 		},
 		{
 			"camera":4,
-			"name":"Camera Enter",
+			"name":"Camera",
 			"rotation":[
 				-0.1834610104560852,
 				-0.20922721922397614,
@@ -1409,7 +1300,7 @@
 		},
 		{
 			"camera":5,
-			"name":"Camera Exit",
+			"name":"Camera",
 			"rotation":[
 				-0.1345386654138565,
 				0.8552250862121582,
@@ -1424,7 +1315,7 @@
 		},
 		{
 			"camera":6,
-			"name":"Camera Shaft",
+			"name":"Camera",
 			"rotation":[
 				-0.6172481775283813,
 				-0.0130305802449584,
@@ -1436,11 +1327,115 @@
 				0.8125836253166199,
 				-0.10581349581480026
 			]
+		},
+		{
+			"extensions":{
+				"KHR_physics_rigid_bodies":{
+					"collider":{
+						"geometry":{
+							"convexHull":false,
+							"mesh":38
+						},
+						"physicsMaterial":1,
+						"collisionFilter":1
+					}
+				}
+			},
+			"name":"proxy-track-lower-bottom",
+			"rotation":[
+				-0.70710688829422,
+				0,
+				0,
+				0.7071066498756409
+			],
+			"translation":[
+				0.049842603504657745,
+				0.7262115478515625,
+				-0.11497820913791656
+			]
+		},
+		{
+			"extensions":{
+				"KHR_physics_rigid_bodies":{
+					"collider":{
+						"geometry":{
+							"convexHull":false,
+							"mesh":39
+						},
+						"physicsMaterial":1,
+						"collisionFilter":1
+					}
+				}
+			},
+			"name":"proxy-track-lower-top",
+			"rotation":[
+				-0.70710688829422,
+				0,
+				0,
+				0.7071066498756409
+			],
+			"translation":[
+				0.049842603504657745,
+				0.7639617919921875,
+				-0.11497820913791656
+			]
+		},
+		{
+			"extensions":{
+				"KHR_physics_rigid_bodies":{
+					"collider":{
+						"geometry":{
+							"convexHull":false,
+							"mesh":40
+						},
+						"physicsMaterial":1,
+						"collisionFilter":1
+					}
+				}
+			},
+			"name":"proxy-track-upper-bottom",
+			"rotation":[
+				-0.70710688829422,
+				0,
+				0,
+				0.7071066498756409
+			],
+			"translation":[
+				0.049842603504657745,
+				0.7262115478515625,
+				-0.11497820913791656
+			]
+		},
+		{
+			"extensions":{
+				"KHR_physics_rigid_bodies":{
+					"collider":{
+						"geometry":{
+							"convexHull":false,
+							"mesh":41
+						},
+						"physicsMaterial":1,
+						"collisionFilter":1
+					}
+				}
+			},
+			"name":"proxy-track-upper-top",
+			"rotation":[
+				-0.70710688829422,
+				0,
+				0,
+				0.7071066498756409
+			],
+			"translation":[
+				0.05020309239625931,
+				0.764373779296875,
+				-0.11496295034885406
+			]
 		}
 	],
 	"cameras":[
 		{
-			"name":"Camera Overview",
+			"name":"Overview",
 			"perspective":{
 				"yfov":0.7853981852531433,
 				"zfar":3,
@@ -1449,7 +1444,7 @@
 			"type":"perspective"
 		},
 		{
-			"name":"Camera Below",
+			"name":"Below",
 			"perspective":{
 				"yfov":0.7853981852531433,
 				"zfar":3,
@@ -1458,7 +1453,7 @@
 			"type":"perspective"
 		},
 		{
-			"name":"Camera Orbiter",
+			"name":"Orbiter",
 			"perspective":{
 				"yfov":0.7755470275878906,
 				"zfar":3,
@@ -1467,7 +1462,7 @@
 			"type":"perspective"
 		},
 		{
-			"name":"Camera Wheel",
+			"name":"Wheel",
 			"perspective":{
 				"yfov":0.7853981852531433,
 				"zfar":3,
@@ -1476,7 +1471,7 @@
 			"type":"perspective"
 		},
 		{
-			"name":"Camera Enter",
+			"name":"Enter",
 			"perspective":{
 				"yfov":0.7853981852531433,
 				"zfar":3,
@@ -1485,7 +1480,7 @@
 			"type":"perspective"
 		},
 		{
-			"name":"Camera Exit",
+			"name":"Exit",
 			"perspective":{
 				"yfov":0.7853981852531433,
 				"zfar":3,
@@ -1494,7 +1489,7 @@
 			"type":"perspective"
 		},
 		{
-			"name":"Camera Shaft",
+			"name":"Shaft",
 			"perspective":{
 				"yfov":0.7853981852531433,
 				"zfar":3,
@@ -1521,9 +1516,9 @@
 			"name":"light-blinker",
 			"samplers":[
 				{
-					"input":129,
+					"input":141,
 					"interpolation":"LINEAR",
-					"output":130
+					"output":142
 				}
 			]
 		},
@@ -1541,35 +1536,12 @@
 					}
 				}
 			],
-			"name":"elevator-scroll",
+			"name":"elevator-scroller",
 			"samplers":[
 				{
-					"input":129,
+					"input":141,
 					"interpolation":"LINEAR",
-					"output":131
-				}
-			]
-		},
-		{
-			"channels":[
-				{
-					"sampler":0,
-					"target":{
-						"extensions":{
-							"KHR_animation_pointer":{
-								"pointer":"/materials/10/emissiveTexture/extensions/KHR_texture_transform/offset"
-							}
-						},
-						"path":"pointer"
-					}
-				}
-			],
-			"name":"elevator-scroll2",
-			"samplers":[
-				{
-					"input":129,
-					"interpolation":"LINEAR",
-					"output":131
+					"output":143
 				}
 			]
 		}
@@ -1587,6 +1559,9 @@
 			"extensions":{
 				"KHR_materials_clearcoat":{
 					"clearcoatFactor":1
+				},
+				"KHR_materials_emissive_strength":{
+					"emissiveStrength":20
 				}
 			},
 			"name":"marble2",
@@ -1614,6 +1589,9 @@
 			"extensions":{
 				"KHR_materials_clearcoat":{
 					"clearcoatFactor":1
+				},
+				"KHR_materials_emissive_strength":{
+					"emissiveStrength":20
 				}
 			},
 			"name":"marble3",
@@ -1641,6 +1619,9 @@
 			"extensions":{
 				"KHR_materials_clearcoat":{
 					"clearcoatFactor":1
+				},
+				"KHR_materials_emissive_strength":{
+					"emissiveStrength":20
 				}
 			},
 			"name":"marble1",
@@ -1727,7 +1708,7 @@
 			},
 			"extensions":{
 				"KHR_materials_emissive_strength":{
-					"emissiveStrength":2
+					"emissiveStrength":20
 				}
 			},
 			"name":"light-blinker",
@@ -1826,12 +1807,17 @@
 				},
 				"index":20
 			},
+			"extensions":{
+				"KHR_materials_emissive_strength":{
+					"emissiveStrength":4.280737340450287
+				}
+			},
 			"name":"elevator",
 			"pbrMetallicRoughness":{
 				"baseColorFactor":[
 					0,
-					0.4941176772117615,
-					0.501960813999176,
+					1,
+					1,
 					1
 				],
 				"baseColorTexture":{
@@ -2350,6 +2336,54 @@
 					"indices":128
 				}
 			]
+		},
+		{
+			"name":"proxy-track-lower-bottom",
+			"primitives":[
+				{
+					"attributes":{
+						"POSITION":129,
+						"NORMAL":130
+					},
+					"indices":131
+				}
+			]
+		},
+		{
+			"name":"proxy-track-lower-top",
+			"primitives":[
+				{
+					"attributes":{
+						"POSITION":132,
+						"NORMAL":133
+					},
+					"indices":134
+				}
+			]
+		},
+		{
+			"name":"proxy-track-upper-bottom",
+			"primitives":[
+				{
+					"attributes":{
+						"POSITION":135,
+						"NORMAL":136
+					},
+					"indices":137
+				}
+			]
+		},
+		{
+			"name":"proxy-track-upper-top",
+			"primitives":[
+				{
+					"attributes":{
+						"POSITION":138,
+						"NORMAL":139
+					},
+					"indices":140
+				}
+			]
 		}
 	],
 	"textures":[
@@ -2642,7 +2676,7 @@
 			"min":[
 				-0.11856674402952194,
 				-0.12100857496261597,
-				0.0014637410640716553
+				0.0015788120217621326
 			],
 			"type":"VEC3"
 		},
@@ -3595,15 +3629,15 @@
 		{
 			"bufferView":122,
 			"componentType":5126,
-			"count":238,
+			"count":204,
 			"max":[
-				0.5280321836471558,
-				0.5280322432518005,
+				0.32649222016334534,
+				0.32649222016334534,
 				0.800000011920929
 			],
 			"min":[
-				-0.5280320644378662,
-				-0.528032124042511,
+				-0.3264921307563782,
+				-0.3264921307563782,
 				-0.09166013449430466
 			],
 			"type":"VEC3"
@@ -3611,19 +3645,19 @@
 		{
 			"bufferView":123,
 			"componentType":5126,
-			"count":238,
+			"count":204,
 			"type":"VEC3"
 		},
 		{
 			"bufferView":124,
 			"componentType":5126,
-			"count":238,
+			"count":204,
 			"type":"VEC2"
 		},
 		{
 			"bufferView":125,
 			"componentType":5123,
-			"count":960,
+			"count":768,
 			"type":"SCALAR"
 		},
 		{
@@ -3657,6 +3691,118 @@
 		{
 			"bufferView":129,
 			"componentType":5126,
+			"count":271,
+			"max":[
+				0.10238082706928253,
+				0.2392875701189041,
+				-0.36924177408218384
+			],
+			"min":[
+				-0.4000468850135803,
+				-0.6118580102920532,
+				-0.7112981677055359
+			],
+			"type":"VEC3"
+		},
+		{
+			"bufferView":130,
+			"componentType":5126,
+			"count":271,
+			"type":"VEC3"
+		},
+		{
+			"bufferView":131,
+			"componentType":5123,
+			"count":1218,
+			"type":"SCALAR"
+		},
+		{
+			"bufferView":132,
+			"componentType":5126,
+			"count":1229,
+			"max":[
+				0.1193482056260109,
+				0.2428114116191864,
+				-0.38485461473464966
+			],
+			"min":[
+				-0.40360718965530396,
+				-0.6154251098632812,
+				-0.7098066806793213
+			],
+			"type":"VEC3"
+		},
+		{
+			"bufferView":133,
+			"componentType":5126,
+			"count":1229,
+			"type":"VEC3"
+		},
+		{
+			"bufferView":134,
+			"componentType":5123,
+			"count":1308,
+			"type":"SCALAR"
+		},
+		{
+			"bufferView":135,
+			"componentType":5126,
+			"count":50,
+			"max":[
+				0.07976697385311127,
+				0.06159737706184387,
+				0.025813903659582138
+			],
+			"min":[
+				-0.09607157111167908,
+				-0.10210692882537842,
+				-0.03239315748214722
+			],
+			"type":"VEC3"
+		},
+		{
+			"bufferView":136,
+			"componentType":5126,
+			"count":50,
+			"type":"VEC3"
+		},
+		{
+			"bufferView":137,
+			"componentType":5123,
+			"count":216,
+			"type":"SCALAR"
+		},
+		{
+			"bufferView":138,
+			"componentType":5126,
+			"count":60,
+			"max":[
+				0.08341598510742188,
+				0.06513214111328125,
+				0.03470200300216675
+			],
+			"min":[
+				-0.0998329371213913,
+				-0.10192079097032547,
+				-0.03093913197517395
+			],
+			"type":"VEC3"
+		},
+		{
+			"bufferView":139,
+			"componentType":5126,
+			"count":60,
+			"type":"VEC3"
+		},
+		{
+			"bufferView":140,
+			"componentType":5123,
+			"count":216,
+			"type":"SCALAR"
+		},
+		{
+			"bufferView":141,
+			"componentType":5126,
 			"count":101,
 			"max":[
 				4.166666666666667
@@ -3667,13 +3813,13 @@
 			"type":"SCALAR"
 		},
 		{
-			"bufferView":130,
+			"bufferView":142,
 			"componentType":5126,
 			"count":101,
 			"type":"VEC2"
 		},
 		{
-			"bufferView":131,
+			"bufferView":143,
 			"componentType":5126,
 			"count":101,
 			"type":"VEC2"
@@ -4414,60 +4560,132 @@
 		},
 		{
 			"buffer":0,
-			"byteLength":2856,
+			"byteLength":2448,
 			"byteOffset":1948980,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteLength":2856,
-			"byteOffset":1951836,
+			"byteLength":2448,
+			"byteOffset":1951428,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteLength":1904,
-			"byteOffset":1954692,
+			"byteLength":1632,
+			"byteOffset":1953876,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteLength":1920,
-			"byteOffset":1956596,
+			"byteLength":1536,
+			"byteOffset":1955508,
 			"target":34963
 		},
 		{
 			"buffer":0,
 			"byteLength":4968,
-			"byteOffset":1958516,
+			"byteOffset":1957044,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":4968,
-			"byteOffset":1963484,
+			"byteOffset":1962012,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":2472,
-			"byteOffset":1968452,
+			"byteOffset":1966980,
+			"target":34963
+		},
+		{
+			"buffer":0,
+			"byteLength":3252,
+			"byteOffset":1969452,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":3252,
+			"byteOffset":1972704,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":2436,
+			"byteOffset":1975956,
+			"target":34963
+		},
+		{
+			"buffer":0,
+			"byteLength":14748,
+			"byteOffset":1978392,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":14748,
+			"byteOffset":1993140,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":2616,
+			"byteOffset":2007888,
+			"target":34963
+		},
+		{
+			"buffer":0,
+			"byteLength":600,
+			"byteOffset":2010504,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":600,
+			"byteOffset":2011104,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":432,
+			"byteOffset":2011704,
+			"target":34963
+		},
+		{
+			"buffer":0,
+			"byteLength":720,
+			"byteOffset":2012136,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":720,
+			"byteOffset":2012856,
+			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":432,
+			"byteOffset":2013576,
 			"target":34963
 		},
 		{
 			"buffer":0,
 			"byteLength":404,
-			"byteOffset":1970924
+			"byteOffset":2014008
 		},
 		{
 			"buffer":0,
 			"byteLength":808,
-			"byteOffset":1971328
+			"byteOffset":2014412
 		},
 		{
 			"buffer":0,
 			"byteLength":808,
-			"byteOffset":1972136
+			"byteOffset":2015220
 		}
 	],
 	"samplers":[
@@ -4478,7 +4696,7 @@
 	],
 	"buffers":[
 		{
-			"byteLength":1972944,
+			"byteLength":2016028,
 			"uri":"MarblesForever.bin"
 		}
 	]
