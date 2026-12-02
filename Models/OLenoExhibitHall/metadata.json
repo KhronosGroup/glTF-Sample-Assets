@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "legal": [
+    {
+      "license": "CC-BY-NC-4.0",
+      "year": "2026",
+      "artist": "Chip Weatherman",
+      "what": "Capture",
+      "owner": "Chip Weatherman",
+      "spdx": "CC-BY-NC-4.0",
+      "icon": "https://licensebuttons.net/l/by-nc/4.0/88x31.png",
+      "text": "Creative Commons Attribution Non Commercial 4.0 International",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/legalcode"
+    }
+  ],
+  "tags": [
+    "extension",
+    "testing"
+  ],
+  "screenshot": "screenshot/screenshot.jpg",
+  "name": "O’Leno Exhibit Hall",
+  "path": "./Models/OLenoExhibitHall",
+  "summary": "A timber exhibit hall recorded as 200,000 Gaussian splats with degree-three spherical harmonics.",
+  "createReadme": true
+}
