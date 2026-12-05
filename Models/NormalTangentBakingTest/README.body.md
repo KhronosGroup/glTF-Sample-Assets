@@ -36,11 +36,11 @@ Tangent space normal maps are often used in two ways:
 1. To represent surface curvature from high-resolution geometry on lower-resolution geometry for use in a real-time renderer.
 2. To tile high-frequency details across arbitrary meshes.
 
-This asset tests the former. A normal map texture is created ("baked") for a specific geometry and cannot be reused on meshes with different vertex normals. 
+This asset tests the former. A normal map texture is created ("baked") for a specific geometry and cannot be reused on meshes with different vertex normals.
 
 The pixels in the normal map represent surface vectors which allow a shader to translate lighting from world space into the specific model's own local space (or vice versa, depending on the implementation).
 
-Each model's local tangent space is uniquely calculated from the model's vertex normals and texture coordinates. The tangents can be precalculated by the baking software and exported into the glTF, or they can be omitted from export and the renderer must recalculate the tangents. Either way, tangents are required to reproduce the normal data in a renderer. 
+Each model's local tangent space is uniquely calculated from the model's vertex normals and texture coordinates. The tangents can be precalculated by the baking software and exported into the glTF, or they can be omitted from export and the renderer must recalculate the tangents. Either way, tangents are required to reproduce the normal data in a renderer.
 
 To faithfully reproduce the curvature captured from the high-resolution geometry, the baking software must use [MikkTSpace](https://github.com/mmikk/MikkTSpace) which is the same tangent basis used in glTF.
 
@@ -102,7 +102,7 @@ Additionally, these extreme gradients cause increased errors in texture compress
 
 ### Easy, Medium, Difficult
 
-The colored labels below the meshes indicate roughly how difficult it is for different renderers to shade the normal maps properly. 
+The colored labels below the meshes indicate roughly how difficult it is for different renderers to shade the normal maps properly.
 
 ![Easy, Medium, Difficult labels](screenshot/easy-medium-difficult.jpg)
 <br/>_The easy/medium/difficult labels._
