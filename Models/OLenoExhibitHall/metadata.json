@@ -20,6 +20,6 @@
   "screenshot": "screenshot/screenshot.jpg",
   "name": "O’Leno Exhibit Hall",
   "path": "./Models/OLenoExhibitHall",
-  "summary": "A timber exhibit hall recorded as 200,000 Gaussian splats with degree-three spherical harmonics.",
+  "summary": "A 200,000-splat interior scan for testing glTF import, camera orientation and degree-three spherical harmonics.",
   "createReadme": true
 }
