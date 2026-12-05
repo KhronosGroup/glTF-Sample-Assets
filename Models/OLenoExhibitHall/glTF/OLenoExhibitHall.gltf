@@ -1,0 +1,274 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "pack_ply.py",
+    "copyright": "Copyright 2026 Chip Weatherman. Licensed under CC BY-NC 4.0.",
+    "extras": {
+      "author": "Chip Weatherman",
+      "license": "CC-BY-NC-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "modification": "Selected 200,000 of 9,000,000 original Gaussian splats and converted to glTF."
+    }
+  },
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_gaussian_splatting"
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0,
+        1
+      ],
+      "name": "O’Leno exhibit hall"
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "name": "Exhibit hall",
+      "rotation": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Hall interior",
+      "camera": 0,
+      "matrix": [
+        -0.9886439442634583,
+        0.021705973893404007,
+        -0.14870105683803558,
+        0.0,
+        0.03001595474779606,
+        0.998096764087677,
+        -0.05386935546994209,
+        0.0,
+        0.1472487449645996,
+        -0.05772101879119873,
+        -0.9874138236045837,
+        0.0,
+        0.729055643081665,
+        0.11597304046154022,
+        -3.242913246154785,
+        1.0
+      ]
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Exhibit hall Gaussian splats",
+      "primitives": [
+        {
+          "mode": 0,
+          "attributes": {
+            "POSITION": 0,
+            "KHR_gaussian_splatting:ROTATION": 1,
+            "KHR_gaussian_splatting:SCALE": 2,
+            "KHR_gaussian_splatting:OPACITY": 3,
+            "KHR_gaussian_splatting:SH_DEGREE_0_COEF_0": 4,
+            "KHR_gaussian_splatting:SH_DEGREE_1_COEF_0": 5,
+            "KHR_gaussian_splatting:SH_DEGREE_1_COEF_1": 6,
+            "KHR_gaussian_splatting:SH_DEGREE_1_COEF_2": 7,
+            "KHR_gaussian_splatting:SH_DEGREE_2_COEF_0": 8,
+            "KHR_gaussian_splatting:SH_DEGREE_2_COEF_1": 9,
+            "KHR_gaussian_splatting:SH_DEGREE_2_COEF_2": 10,
+            "KHR_gaussian_splatting:SH_DEGREE_2_COEF_3": 11,
+            "KHR_gaussian_splatting:SH_DEGREE_2_COEF_4": 12,
+            "KHR_gaussian_splatting:SH_DEGREE_3_COEF_0": 13,
+            "KHR_gaussian_splatting:SH_DEGREE_3_COEF_1": 14,
+            "KHR_gaussian_splatting:SH_DEGREE_3_COEF_2": 15,
+            "KHR_gaussian_splatting:SH_DEGREE_3_COEF_3": 16,
+            "KHR_gaussian_splatting:SH_DEGREE_3_COEF_4": 17,
+            "KHR_gaussian_splatting:SH_DEGREE_3_COEF_5": 18,
+            "KHR_gaussian_splatting:SH_DEGREE_3_COEF_6": 19
+          },
+          "extensions": {
+            "KHR_gaussian_splatting": {
+              "kernel": "ellipse",
+              "colorSpace": "srgb_rec709_display"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "byteOffset": 0,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3",
+      "min": [
+        -5.234868049621582,
+        -3.978013038635254,
+        -5.638469696044922
+      ],
+      "max": [
+        6.258092403411865,
+        2.844216823577881,
+        5.150076389312744
+      ]
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 12,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 28,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 40,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 44,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 56,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 68,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 80,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 92,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 104,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 116,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 128,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 140,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 152,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 164,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 176,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 188,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 200,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 212,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 224,
+      "count": 200000,
+      "componentType": 5126,
+      "type": "VEC3"
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 47200000,
+      "uri": "OLenoExhibitHall.bin"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 47200000,
+      "byteStride": 236,
+      "target": 34962
+    }
+  ],
+  "cameras": [
+    {
+      "name": "Hall interior",
+      "type": "perspective",
+      "perspective": {
+        "yfov": 1.5707963267948966,
+        "znear": 0.015
+      }
+    }
+  ]
+}
