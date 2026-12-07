@@ -1,7 +1,7 @@
 ## Screenshot
 
 ![Screenshot from glTF Sample Viewer](screenshot/screenshot_Large.jpg)
-<br/>_Screenshot from [glTF Sample Viewer](https://github.khronos.org/glTF-Sample-Viewer-Release/)._
+<br/>_Screenshot from [glTF Sample Viewer](https://github.khronos.org/glTF-Sample-Viewer-Release/), using HDR: Colorful Studio and Orientation: -X to highlight the shading differences._
 
 ## Description
 
@@ -115,6 +115,10 @@ Soft edges are the most challenging to shade properly, because it is more diffic
 
 ## Creation Details
 
-The normal maps were baked in 3ds Max 2024.2 with the V-Ray 6.10.08 renderer. 3ds Max was set to use Mikktspace tangent basis for baking. V-Ray uses the DirectX convention with the green channel representing Y-down, while glTF uses the OpenGL convention of Y-up, therefore the green channel in each texture was inverted after baking.
+The normal maps were baked in 3ds Max 2024.2 with the V-Ray 6.10.08 renderer. 3ds Max was set to use Mikktspace tangent basis for baking. 
+
+All meshes were triangulated before baking, since triangulation can affect how tangents are created. It is essential to triangulate before baking, to prevent shading errors when an application decides to export with a different triangulation than what was used during baking.
+
+V-Ray uses the DirectX convention with the green channel representing Y-down, while glTF uses the OpenGL convention of Y-up, therefore the green channel in each texture was inverted after baking.
 
 Blender by contrast uses Mikktspace tangent basis for baking by default, and uses the OpenGL convention with the green channel representing Y-up, which already matches the glTF convention.
