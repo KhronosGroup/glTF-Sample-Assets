@@ -115,7 +115,7 @@ Soft edges are the most challenging to shade properly, because it is more diffic
 
 ## Creation Details
 
-The normal maps were baked in 3ds Max 2024.2 with the V-Ray 6.10.08 renderer. 3ds Max was set to use Mikktspace tangent basis for baking. 
+The normal maps were baked in 3ds Max 2024.2 with the V-Ray 6.10.08 renderer. 3ds Max was set to use Mikktspace tangent basis for baking.
 
 All meshes were triangulated before baking, since triangulation can affect how tangents are created. It is essential to triangulate before baking, to prevent shading errors when an application decides to export with a different triangulation than what was used during baking.
 
