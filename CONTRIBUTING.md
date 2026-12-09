@@ -138,6 +138,7 @@ The following tags are currently recognized as elements of the `tags` array in t
 
 - `core`: Models that only use the core glTF 2.0 features and capabilities.
 - `extension`: Models that use one or more extensions.
+- `interactivity`: Models that use `KHR_interactivity` to define interactive behavior.
 - `showcase`: Models that are featured in some glTF/Khronos publicity.
 - `testing`: Models that are used for testing various features or capabilities of importers, viewers, or converters.
 - `pbrtest`: Models that are used for illustrating the effect of PBR properties.
