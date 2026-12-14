@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "legal": [
+    {
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "artist": "Needle Tools GmbH",
+      "year": "2026",
+      "owner": "Needle Tools GmbH",
+      "what": "Everything",
+      "text": "Creative Commons Attribution 4.0 International",
+      "spdx": "CC-BY-4.0",
+      "icon": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    },
+    {
+      "license": "LicenseRef-LegalMark-NeedleTools",
+      "licenseUrl": "../../LICENSES/LicenseRef-LegalMark-NeedleTools.txt",
+      "artist": "Non-copyrightable logo",
+      "year": "2026",
+      "owner": "Needle Tools GmbH",
+      "what": "Needle logo",
+      "text": "Needle Tools Trademark or Logo",
+      "icon": ""
+    }
+  ],
+  "tags": [
+    "extension",
+    "interactivity"
+  ],
+  "screenshot": "screenshot/screenshot.jpg",
+  "name": "TowerDefense",
+  "path": "./Models/TowerDefense",
+  "summary": "An endless tower defense game running entirely in KHR_interactivity.",
+  "createReadme": true
+}
