@@ -1471,6 +1471,32 @@
     }
   },
   {
+    "label": "Scatter Anisotropy",
+    "name": "ScatterAnisotropy",
+    "screenshot": "screenshot/screenshot.webp",
+    "tags": [
+      "showcase",
+      "extension"
+    ],
+    "variants": {
+      "glTF": "ScatterAnisotropy.gltf",
+      "glTF-Binary": "ScatterAnisotropy.glb"
+    }
+  },
+  {
+    "label": "Scatter Color and Density",
+    "name": "ScatterColorAndDensity",
+    "screenshot": "screenshot/screenshot.webp",
+    "tags": [
+      "showcase",
+      "extension"
+    ],
+    "variants": {
+      "glTF": "ScatterColorAndDensity.gltf",
+      "glTF-Binary": "ScatterColorAndDensity.glb"
+    }
+  },
+  {
     "label": "ScatterPlant",
     "name": "ScatterPlant",
     "screenshot": "screenshot/screenshot.jpg",
@@ -1481,6 +1507,32 @@
     "variants": {
       "glTF": "ScatterPlant.gltf",
       "glTF-Binary": "ScatterPlant.glb"
+    }
+  },
+  {
+    "label": "Scatter Strength",
+    "name": "ScatterStrength",
+    "screenshot": "screenshot/screenshot.webp",
+    "tags": [
+      "showcase",
+      "extension"
+    ],
+    "variants": {
+      "glTF": "ScatterStrength.gltf",
+      "glTF-Binary": "ScatterStrength.glb"
+    }
+  },
+  {
+    "label": "Scatter Strength Thin-Walled",
+    "name": "ScatterStrengthThin-Walled",
+    "screenshot": "screenshot/screenshot.webp",
+    "tags": [
+      "showcase",
+      "extension"
+    ],
+    "variants": {
+      "glTF": "ScatterStrengthThin-Walled.gltf",
+      "glTF-Binary": "ScatterStrengthThin-Walled.glb"
     }
   },
   {
