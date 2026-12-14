@@ -15,6 +15,11 @@
     "summary": "Models that use one or more extensions."
   },
   {
+    "file": "Models-interactivity.md",
+    "tags": ["interactivity"],
+    "summary": "Models that use KHR_interactivity to define interactive behavior."
+  },
+  {
     "file": "Models-issues.md",
     "tags": ["issues"],
     "summary": "Models with one or more issues with respect to ownership, license, or markings."
