@@ -17,7 +17,7 @@
         "showcase",
         "extension"
     ],
-    "screenshot": "screenshot/screenshot.png",
+    "screenshot": "screenshot/screenshot.webp",
     "name": "Scatter Strength Thin-Walled",
     "path": "./Models/ScatterStrengthThin-Walled",
     "summary": "Thin-Walled Scattering Strength",

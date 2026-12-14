@@ -17,7 +17,7 @@
         "showcase",
         "extension"
     ],
-    "screenshot": "screenshot/screenshot.png",
+    "screenshot": "screenshot/screenshot.webp",
     "name": "Scatter Strength",
     "path": "./Models/ScatterStrength",
     "summary": "Volumetric Scattering Strength",
