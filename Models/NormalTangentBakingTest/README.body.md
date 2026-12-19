@@ -21,14 +21,14 @@ This asset can be used to stress-test glTF renderers to uncover differences in t
 
 1. Visually compare the three low-resolution variants with the high resolution source model. The three should shade nearly identically, and the lighting direction should match the source model.
 
-![Screenshot from Rhodonite Editor](screenshot/screenshot_rhodonite-editor.webp)
-<br/>_Screenshot from [Rhodonite Editor](https://editor.librn.com/). Shading is nearly identical between the meshes._
-
 ![Screenshot from glTF Sample Viewer](screenshot/screenshot_gltf-sample-viewer.webp)
-<br/>_Screenshot from [glTF Sample Viewer](https://github.khronos.org/glTF-Sample-Viewer-Release/). Shading is mostly the same except the BoxSoft on the right has some differences._
+<br/>_Screenshot from [glTF Sample Viewer](https://github.khronos.org/glTF-Sample-Viewer-Release/). Shading is nearly identical between the meshes._
+
+![Screenshot from Rhodonite Editor](screenshot/screenshot_rhodonite-editor.webp)
+<br/>_Screenshot from [Rhodonite Editor](https://editor.librn.com/). Shading is mostly the same except the BoxSoft on the right has some differences._
 
 ![Screenshot from 3D AI glTF Viewer](screenshot/screenshot_3d-ai.webp)
-<br/>_Screenshot from [3D AI glTF Viewer](https://the3dai.com/gltf-viewer). The three boxes show fundamentally incorrect shading compared with the source model and each other._
+<br/>_Screenshot from [3D AI glTF Viewer](https://the3dai.com/gltf-viewer). The three boxes show fundamentally incorrect shading compared with the source model and to each other._
 
 ## Baked Tangent Space
 
