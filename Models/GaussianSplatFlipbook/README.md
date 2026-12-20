@@ -10,6 +10,7 @@
 
 * KHR_animation_pointer
 * KHR_gaussian_splatting
+* KHR_gaussian_splatting_compression_spz_2
 * KHR_node_visibility
 
 ## Summary
@@ -58,6 +59,10 @@ When a viewer supports `KHR_node_visibility` but not `KHR_animation_pointer`, it
 ![NoAnimationPointer](screenshot/NoAnimationPointer.png)
 
 When a viewer does not support `KHR_gaussian_splatting`, it may draw the `COLOR_0` fallback as points.
+
+## SPZ variant
+
+`glTF-SPZ` holds the same 48 frames, with each frame's splats stored as an SPZ file (format version 3) through the draft [`KHR_gaussian_splatting_compression_spz_2`](https://github.com/KhronosGroup/glTF/pull/2531) extension. Each primitive keeps placeholder accessors without data, and the frame's SPZ bytes sit in the extension's `bufferView`. The frames were encoded with Niantic's SPZ library (v3.0.0), declaring the glTF axes (`LUF`) in the pack options as the draft requires. The buffer is 458 KB, against 2.6 MB for the uncompressed variant. The extension is listed in `extensionsRequired`. As the extension is not ratified yet, this variant may change with it.
 
 ## Legal
 
