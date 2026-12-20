@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "legal": [
+    {
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "artist": "Moholo Inc.",
+      "year": "2026",
+      "owner": "Moholo Inc.",
+      "what": "Everything",
+      "text": "Creative Commons Attribution 4.0 International",
+      "spdx": "CC-BY-4.0",
+      "icon": "https://licensebuttons.net/l/by/4.0/88x31.png"
+    }
+  ],
+  "tags": [
+    "extension",
+    "testing"
+  ],
+  "screenshot": "screenshot/screenshot.gif",
+  "name": "GaussianSplatFlipbook",
+  "path": "./Models/GaussianSplatFlipbook",
+  "summary": "A 48-frame Gaussian splat flipbook: one KHR_gaussian_splatting primitive per frame, switched by KHR_node_visibility animated with KHR_animation_pointer",
+  "createReadme": true
+}
