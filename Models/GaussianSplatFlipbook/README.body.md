@@ -17,13 +17,13 @@ Each frame shows its own index, `00` to `47`, as splat digits. A hand points at 
 * The frames are independent. Each one is a complete splat set, no accessor is shared between frames, and the splat count differs from frame to frame (653 to 809).
 * Initially `frame_000` has `visible: true` and every other frame node has `visible: false`.
 * There is one animation, `GaussianSplatFlipbook`, with one shared sampler input of 49 key times: 0, 1/24, ..., 2 seconds.
-* It has 48 `STEP` channels. Channel *i* targets `/nodes/{frame i}/extensions/KHR_node_visibility/visible`. Its unsigned-byte output is 1 at key *i* and 0 at every other key. At any time exactly one frame is visible: frame ⌊24·*t*⌋ mod 48.
+* It has 48 `STEP` channels. Channel *i* targets `/nodes/{frame i}/extensions/KHR_node_visibility/visible`. Its unsigned-byte output is 1 at key *i* and 0 at every other key. The last frame's channel is also 1 at the final key (*t* = 2 s), so that frame stays visible when a player stops at the end. At any time *t* from 0 to 2 s exactly one frame is visible: frame min(⌊24·*t*⌋, 47).
 * `KHR_node_visibility` is listed in `extensionsUsed` but not in `extensionsRequired`, so that a viewer without it shows the failure case below instead of refusing the file.
 * The content is synthetic and generated procedurally.
 
 ## Test cases
 
-When a viewer supports all three extensions, it plays the animation shown in the screenshot above: one number, the hand on the matching tick, moving clockwise and wrapping from `47` to `00` every two seconds. A paused or seeked animation at time *t* shows frame ⌊24·*t*⌋ mod 48.
+When a viewer supports all three extensions, it plays the animation shown in the screenshot above: one number, the hand on the matching tick, moving clockwise. A looping player wraps from `47` to `00` every two seconds; a player that does not loop stops on `47`. A paused or seeked animation at time *t* shows frame min(⌊24·*t*⌋, 47).
 
 When a viewer supports `KHR_gaussian_splatting` but not `KHR_node_visibility`, it draws every frame at once. The digits overlap and 48 hands form a full ring:
 
