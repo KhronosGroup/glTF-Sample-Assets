@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "name": "Slerp Test",
+  "path": "./Models/SlerpTest",
+  "summary": "Eight animated dials compare quaternion interpolation with independently sampled reference positions.",
+  "screenshot": "screenshot/screenshot.png",
+  "tags": [
+    "core",
+    "testing"
+  ],
+  "legal": [
+    {
+      "license": "CC0-1.0",
+      "year": "2026",
+      "artist": "zhishuo0406-coder",
+      "what": "Everything",
+      "owner": "zhishuo0406-coder"
+    }
+  ],
+  "createReadme": true
+}
