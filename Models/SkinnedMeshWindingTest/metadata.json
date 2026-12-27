@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "name": "Skinned Mesh Winding Test",
+  "path": "./Models/SkinnedMeshWindingTest",
+  "summary": "Six instances of a single-sided triangle test how node and joint reflections affect back-face culling.",
+  "screenshot": "screenshot/screenshot.png",
+  "tags": [
+    "core",
+    "testing"
+  ],
+  "legal": [
+    {
+      "license": "CC0-1.0",
+      "year": "2026",
+      "artist": "zhishuo0406-coder",
+      "what": "Everything",
+      "owner": "zhishuo0406-coder"
+    }
+  ],
+  "createReadme": true
+}
