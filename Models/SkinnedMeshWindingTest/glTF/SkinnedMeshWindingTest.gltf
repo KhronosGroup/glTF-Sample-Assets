@@ -1,0 +1,368 @@
+{
+  "asset": {
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "1  No skin, node +X",
+      "mesh": 0
+    },
+    {
+      "name": "2  No skin, node -X",
+      "mesh": 0,
+      "scale": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "3  Node +X, joint +X",
+      "mesh": 0,
+      "skin": 0
+    },
+    {
+      "name": "4  Node +X, joint -X",
+      "mesh": 0,
+      "skin": 1
+    },
+    {
+      "name": "5  Node -X, joint +X",
+      "mesh": 0,
+      "skin": 2,
+      "scale": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "6  Node -X, joint -X",
+      "mesh": 0,
+      "skin": 3,
+      "scale": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Joint 3"
+    },
+    {
+      "name": "Joint 4",
+      "scale": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Joint 5"
+    },
+    {
+      "name": "Joint 6",
+      "scale": [
+        -1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Reference frame and labels",
+      "mesh": 1
+    }
+  ],
+  "skins": [
+    {
+      "joints": [
+        6
+      ],
+      "inverseBindMatrices": 3
+    },
+    {
+      "joints": [
+        7
+      ],
+      "inverseBindMatrices": 3
+    },
+    {
+      "joints": [
+        8
+      ],
+      "inverseBindMatrices": 4
+    },
+    {
+      "joints": [
+        9
+      ],
+      "inverseBindMatrices": 4
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Single-sided triangle",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "JOINTS_0": 1,
+            "WEIGHTS_0": 2
+          },
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "Labels and open windows",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5
+          },
+          "indices": 6,
+          "material": 1
+        },
+        {
+          "attributes": {
+            "POSITION": 5
+          },
+          "indices": 7,
+          "material": 2
+        },
+        {
+          "attributes": {
+            "POSITION": 5
+          },
+          "indices": 8,
+          "material": 3
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "Test triangle",
+      "doubleSided": false,
+      "emissiveFactor": [
+        1.0,
+        0.13843,
+        0.02029
+      ],
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Frame",
+      "doubleSided": true,
+      "emissiveFactor": [
+        0.007,
+        0.01681,
+        0.0382
+      ],
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Lettering",
+      "doubleSided": false,
+      "emissiveFactor": [
+        0.87137,
+        0.92158,
+        0.95597
+      ],
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Signs and counts",
+      "doubleSided": false,
+      "emissiveFactor": [
+        0.08866,
+        0.7454,
+        0.57112
+      ],
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 3,
+      "type": "VEC3",
+      "min": [
+        -2.52,
+        0.43,
+        0
+      ],
+      "max": [
+        -1.48,
+        1.37,
+        0
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5121,
+      "count": 3,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5121,
+      "count": 3,
+      "type": "VEC4",
+      "normalized": true
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5126,
+      "count": 1,
+      "type": "MAT4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 1,
+      "type": "MAT4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 790,
+      "type": "VEC3",
+      "min": [
+        -3.58,
+        -2.75,
+        -0.018
+      ],
+      "max": [
+        3.58,
+        2.75,
+        0.018
+      ]
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5123,
+      "count": 66,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 906,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5123,
+      "count": 372,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 36,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 36,
+      "byteLength": 12,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 48,
+      "byteLength": 12,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 60,
+      "byteLength": 64
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 124,
+      "byteLength": 64
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 188,
+      "byteLength": 9480,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9668,
+      "byteLength": 132,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9800,
+      "byteLength": 1812,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 11612,
+      "byteLength": 744,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 12356,
+      "uri": "SkinnedMeshWindingTest.bin"
+    }
+  ]
+}
