@@ -67,6 +67,19 @@
     }
   },
   {
+    "label": "Animated Node Hierarchy",
+    "name": "AnimatedNodeHierarchy",
+    "screenshot": "screenshot/screenshot.png",
+    "tags": [
+      "core",
+      "testing"
+    ],
+    "variants": {
+      "glTF": "AnimatedNodeHierarchy.gltf",
+      "glTF-Binary": "AnimatedNodeHierarchy.glb"
+    }
+  },
+  {
     "label": "Animated Triangle",
     "name": "AnimatedTriangle",
     "screenshot": "screenshot/screenshot.gif",

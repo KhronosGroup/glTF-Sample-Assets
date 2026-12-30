@@ -37,6 +37,12 @@ SPDX-FileCopyrightText = "2017 Public"
 SPDX-License-Identifier = "CC0-1.0"
 
 [[annotations]]
+path = "Models/AnimatedNodeHierarchy/*"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Public"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
 path = "Models/AnimatedTriangle/*"
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2017 Public"

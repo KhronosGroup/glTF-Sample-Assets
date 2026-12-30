@@ -1,0 +1,552 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "AnimatedNodeHierarchy procedural generator",
+    "copyright": "2026 Public"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Root",
+      "mesh": 0,
+      "children": [
+        1,
+        4
+      ]
+    },
+    {
+      "name": "Shoulder",
+      "mesh": 1,
+      "translation": [
+        0.0,
+        0.4,
+        0.0
+      ],
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Elbow",
+      "mesh": 2,
+      "translation": [
+        0.0,
+        0.95,
+        0.0
+      ],
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "Tip",
+      "mesh": 3,
+      "translation": [
+        0.0,
+        0.95,
+        0.0
+      ],
+      "scale": [
+        0.42,
+        0.42,
+        0.42
+      ]
+    },
+    {
+      "name": "Beacon",
+      "mesh": 4,
+      "translation": [
+        1.35,
+        0.65,
+        0.0
+      ]
+    }
+  ],
+  "meshes": [
+    {
+      "name": "RootMesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 6
+          },
+          "indices": 0,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "ShoulderMesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 2,
+            "NORMAL": 6
+          },
+          "indices": 0,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "ElbowMesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 3,
+            "NORMAL": 6
+          },
+          "indices": 0,
+          "material": 2
+        }
+      ]
+    },
+    {
+      "name": "TipMesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 6
+          },
+          "indices": 0,
+          "material": 3
+        }
+      ]
+    },
+    {
+      "name": "BeaconMesh",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6
+          },
+          "indices": 0,
+          "material": 4
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "name": "RootRed",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.85,
+          0.2,
+          0.15,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.85
+      }
+    },
+    {
+      "name": "ShoulderGreen",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2,
+          0.75,
+          0.25,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.85
+      }
+    },
+    {
+      "name": "ElbowBlue",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.15,
+          0.35,
+          0.9,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.85
+      }
+    },
+    {
+      "name": "TipYellow",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.95,
+          0.8,
+          0.15,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.85
+      }
+    },
+    {
+      "name": "BeaconMagenta",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.85,
+          0.2,
+          0.75,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.85
+      }
+    }
+  ],
+  "animations": [
+    {
+      "name": "HierarchyMotion",
+      "samplers": [
+        {
+          "input": 7,
+          "interpolation": "LINEAR",
+          "output": 8
+        },
+        {
+          "input": 7,
+          "interpolation": "LINEAR",
+          "output": 9
+        },
+        {
+          "input": 7,
+          "interpolation": "LINEAR",
+          "output": 10
+        },
+        {
+          "input": 7,
+          "interpolation": "LINEAR",
+          "output": 11
+        },
+        {
+          "input": 7,
+          "interpolation": "LINEAR",
+          "output": 12
+        }
+      ],
+      "channels": [
+        {
+          "sampler": 0,
+          "target": {
+            "node": 0,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 1,
+          "target": {
+            "node": 1,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 2,
+          "target": {
+            "node": 2,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 3,
+          "target": {
+            "node": 3,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 4,
+          "target": {
+            "node": 4,
+            "path": "translation"
+          }
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "AnimatedNodeHierarchy.bin",
+      "byteLength": 2180
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 72,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 360,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 648,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 936,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1224,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1512,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1800,
+      "byteLength": 380
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "byteOffset": 0,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR",
+      "max": [
+        23
+      ],
+      "min": [
+        0
+      ]
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "max": [
+        0.75,
+        0.4,
+        0.75
+      ],
+      "min": [
+        -0.75,
+        0.0,
+        -0.75
+      ]
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "max": [
+        0.19,
+        0.95,
+        0.19
+      ],
+      "min": [
+        -0.19,
+        0.0,
+        -0.19
+      ]
+    },
+    {
+      "bufferView": 3,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "max": [
+        0.16,
+        0.95,
+        0.16
+      ],
+      "min": [
+        -0.16,
+        0.0,
+        -0.16
+      ]
+    },
+    {
+      "bufferView": 4,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "max": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "min": [
+        -0.5,
+        -0.5,
+        -0.5
+      ]
+    },
+    {
+      "bufferView": 5,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "max": [
+        0.225,
+        0.225,
+        0.225
+      ],
+      "min": [
+        -0.225,
+        -0.225,
+        -0.225
+      ]
+    },
+    {
+      "bufferView": 6,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3",
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "bufferView": 7,
+      "byteOffset": 0,
+      "componentType": 5126,
+      "count": 5,
+      "type": "SCALAR",
+      "max": [
+        4.0
+      ],
+      "min": [
+        0.0
+      ]
+    },
+    {
+      "bufferView": 7,
+      "byteOffset": 20,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4",
+      "max": [
+        0.0,
+        0.3420201433256687,
+        0.0,
+        1.0
+      ],
+      "min": [
+        0.0,
+        -0.3420201433256687,
+        0.0,
+        0.9396926207859084
+      ]
+    },
+    {
+      "bufferView": 7,
+      "byteOffset": 100,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4",
+      "max": [
+        0.0,
+        0.0,
+        0.4617486132350339,
+        1.0
+      ],
+      "min": [
+        0.0,
+        0.0,
+        0.0,
+        0.8870108331782217
+      ]
+    },
+    {
+      "bufferView": 7,
+      "byteOffset": 180,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC4",
+      "max": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "min": [
+        0.0,
+        0.0,
+        -0.6087614290087207,
+        0.7933533402912352
+      ]
+    },
+    {
+      "bufferView": 7,
+      "byteOffset": 260,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3",
+      "max": [
+        0.55,
+        0.55,
+        0.55
+      ],
+      "min": [
+        0.32,
+        0.32,
+        0.32
+      ]
+    },
+    {
+      "bufferView": 7,
+      "byteOffset": 320,
+      "componentType": 5126,
+      "count": 5,
+      "type": "VEC3",
+      "max": [
+        1.35,
+        0.95,
+        0.0
+      ],
+      "min": [
+        1.35,
+        0.45,
+        0.0
+      ]
+    }
+  ]
+}
