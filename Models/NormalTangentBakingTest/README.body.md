@@ -7,11 +7,11 @@
 
 This asset tests how renderers handle a tangent-space normal map which is "baked" to a specific mesh, but the file does not include precalculated tangents.
 
-The glTF specification indicates that if the asset does not include tangents, then renderers should recalculate the tangents using [MikkTSpace](https://github.com/mmikk/MikkTSpace).
+The glTF specification indicates that if the asset does not include tangents, then renderers should recalculate the tangents using [MikkTSpace](http://www.mikktspace.com/).
 
 Runtime-generated tangent space may be non-portable across implementations. This asset helps to expose how different renderers handle the challenge.
 
-## Rendering Errors
+## Detecting Rendering Errors
 
 This asset can be used to stress-test glTF renderers to uncover differences in the handling of tangent-space normal maps.
 
@@ -29,6 +29,19 @@ This asset can be used to stress-test glTF renderers to uncover differences in t
 
 ![Screenshot from 3D AI glTF Viewer](screenshot/screenshot_3d-ai.webp)
 <br/>_Screenshot from [3D AI glTF Viewer](https://the3dai.com/gltf-viewer). The three boxes show fundamentally incorrect shading compared with the source model and to each other._
+
+## How to Fix Rendering Errors
+
+MikkTSpace allows the bitangent to be computed either *per-vertex* or *per-pixel*. The baker and the renderer have to make the same choice to prevent shading errors.
+
+![Screenshots of per-vertex and per-pixel interpolations](screenshot/pervertex-vs-perpixel.webp)
+<br/>_Per-vertex interpolation (left) causes shading errors, while per-pixel matches Blender's baking method._
+
+Blender computes the bitangent per-pixel, as `sign * cross(N, T)` from the interpolated, unnormalized normal and tangent.
+
+If a renderer computes the bitangent per-vertex, then shading can diverge significantly if the vertex normals differ greatly across each triangle, as is the case with the "soft edges" model.
+
+To resolve these rendering differences, it is best to use MikkTSpace and compute the bitangent per-pixel.
 
 ## Baked Tangent Space
 
